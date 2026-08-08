@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+#div1{
+  background-color: rgb(46, 50, 50);
+  height: 200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 150px;   /* üst-alt: 0, sağ-sol: 40px boşluk */
+}
+
+
+
+  
+
+a{
+  text-decoration: none;
+  color: aliceblue;
+  font-size: x-large;
+  
+}
+ul {
+  
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin-left: auto;
+
+}
+a:hover{
+  background-color: brown;
+  color: rgb(46, 50, 50);
+  
+}
+.logo{
+  color: rgb(192, 54, 12);
+  font-size: 45px;
+  font-weight: bold;
+}
+.sosyal-medya{
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+.sosyal-medya img{
+  width: 100px;
+  height: 100px;
+
+}
+#KY{
+  padding-left: 5px;
+}
+section {
+  scroll-margin-top: 210px;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
