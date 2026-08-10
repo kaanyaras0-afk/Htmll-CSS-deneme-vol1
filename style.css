@@ -15,15 +15,10 @@
   padding: 0 150px;   /* üst-alt: 0, sağ-sol: 40px boşluk */
 }
 
-
-
-  
-
 a{
   text-decoration: none;
   color: aliceblue;
-  font-size: x-large;
-  
+  font-size: x-large;  
 }
 ul {
   
@@ -51,7 +46,6 @@ a:hover{
 .sosyal-medya img{
   width: 100px;
   height: 100px;
-
 }
 #KY{
   padding-left: 5px;
